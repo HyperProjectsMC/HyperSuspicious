@@ -29,7 +29,7 @@
 
 ## Screenshots
 
-![Suspicious blocks highlighted with an outline](SCREENSHOT_URL)
+![Suspicious blocks highlighted with an outline](https://cdn.modrinth.com/data/nDcHziuq/images/f6e331e65c47167b17c9f1e30ec4bcb5a461a493.gif)
 Also check out the gallery!
 
 ## Credits
