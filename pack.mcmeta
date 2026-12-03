@@ -1,0 +1,9 @@
+{
+  "pack": {
+    "description": "Displays where suspicious sand/gravel is to make life easier!",
+    "pack_format": 97.1,
+    "supported_formats": {"min_inclusive": 7, "max_inclusive": 97.1},
+	  "min_format": 7,
+    "max_format": 97.1
+  }
+}
